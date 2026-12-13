@@ -1,0 +1,4 @@
+interface:
+  display_name: "Shorts Kejadian Nyata"
+  short_description: "Berita vertikal, komentar asli, Female V6, dan audit frame"
+  default_prompt: "Gunakan $shorts-kejadian-nyata untuk membuat Shorts peristiwa nyata dengan komentar publik dan pemeriksaan setiap potongan."
