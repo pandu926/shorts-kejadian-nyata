@@ -1,34 +1,13 @@
-# Shorts Kejadian Nyata
+# Shorts Kejadian Nyata 2.0
 
-Skill Codex untuk menyusun berita vertikal berbahasa Indonesia dari rekaman kejadian, komentar publik dan klarifikasi. Termasuk skrip Python untuk memeriksa potongan pendek yang mudah terlewat saat meninjau video satu frame per detik.
+[Unduh ZIP versi terbaru](https://github.com/pandu926/shorts-kejadian-nyata/releases/latest/download/shorts-kejadian-nyata.zip) · [Video contoh Roti’O](https://raw.githubusercontent.com/pandu926/shorts-kejadian-nyata/main/contoh/RotiO-Female-V6-V2.mp4) · [Panduan renderer](references/portabel.md)
 
-[Unduh skill ZIP](https://github.com/pandu926/shorts-kejadian-nyata/releases/latest/download/shorts-kejadian-nyata.zip) · [Unduh video contoh](https://raw.githubusercontent.com/pandu926/shorts-kejadian-nyata/main/contoh/RotiO-Female-V6-V2.mp4) · [Sumber video](contoh/sumber.md)
+![Perbandingan video acuan dan render ulang](references/banding.jpg)
 
-<a href="https://raw.githubusercontent.com/pandu926/shorts-kejadian-nyata/main/contoh/RotiO-Female-V6-V2.mp4"><img src="contoh/RotiO-cover.jpg" width="240" alt="Contoh Shorts Roti’O di Halte Monas"></a>
+Skill Codex dan renderer lokal untuk berita pendek vertikal. Paket ini berisi naskah kerja, renderer, mixer, font Lato Black, sepuluh efek, satu musik, audit, serta proyek demo 19 adegan dari bahan Roti’O. Riset, penyuntingan editorial, verifikasi komentar, dan pembuatan suara baru tetap memerlukan pekerjaan terpisah.
 
-**Roti’O di Halte Monas** · 58 detik · 720 × 1280 · 30 fps · Narasi sintetis Female V6 dan suara asli di lokasi. Hak penggunaan ulang materi pihak ketiga belum diverifikasi.
-
-## Instalasi
-
-Ekstrak ZIP rilis ke dalam folder skills Codex atau gunakan Git.
-
-```bash
-git clone https://github.com/pandu926/shorts-kejadian-nyata.git ~/.codex/skills/shorts-kejadian-nyata
-```
-
-Buka sesi Codex baru dan coba perintah berikut.
-
-> $shorts-kejadian-nyata Buat satu Shorts dari peristiwa nyata dengan rekaman lokasi, komentar berbeda pendapat, dan klarifikasi terbaru. Periksa setiap potongan sebelum menyerahkan MP4.
-
-[SKILL.md](SKILL.md) memandu produksi. Skrip yang disertakan menjalankan audit visual. Produksi memerlukan sumber media, alat editing, dan narator atau layanan suara yang tersedia bagi pengguna. Profil privat Female V6, kredensial, dan cookie tidak disertakan.
-
-## Audit mandiri
-
-Siapkan Python 3, FFmpeg dan FFprobe. Dari direktori repositori jalankan perintah berikut dengan folder keluaran yang masih kosong.
-
-```bash
-python3 -m pip install numpy pillow opencv-python-headless
-python3 scripts/audit.py contoh/RotiO-Female-V6-V2.mp4 qc --window 10.2 10.8
-```
-
-Buka lembar overview, cuts dan detail. Masing-masing berisi maksimal 10 gambar. File frames.csv mencatat perubahan tiap frame. Pada versi awal, presenter terlihat selama 14 frame di antara detik ke-10 dan ke-11. Versi contoh sudah diperbaiki. [Panduan membaca hasil audit](references/audit.md) menjelaskan cara memeriksa sambungan dan membedakan gerakan kamera dari pergantian adegan.
+- Untuk Codex, ekstrak direktori shorts-kejadian-nyata ke folder skills. Pastikan SKILL.md, assets, demo, scripts dan references satu tingkat. Simpan cadangan versi sebelumnya.
+- Ikuti [instalasi dan tes](references/portabel.md) untuk merender demo atau menyiapkan proyek baru. Gunakan Python 3.11–3.12 dan FFmpeg. Instalasi dependensi awal memerlukan akses paket.
+- Contoh perintah pengguna — `$shorts-kejadian-nyata Buat satu Shorts kejadian nyata. Gunakan renderer bawaan, tangkapan layar sumber, komentar terverifikasi dan audio lokasi. Audit semua sambungan.`
+- [Perbandingan gambar](references/banding.jpg) memperlihatkan render ulang adegan dari aset terpisah. Master demo sudah berisi suara Female V6, musik, efek dan dialog. Model suara, profil privat dan cookie tidak disertakan.
+- [Kredit demo](demo/sumber.md). Musik dan efek bawaan dihasilkan secara prosedural dari kit audio GrowKaz. Font disertai [lisensi Lato](assets/LICENSE-Lato.txt). Izin publikasi ulang materi berita belum diverifikasi.

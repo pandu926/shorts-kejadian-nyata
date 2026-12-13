@@ -1,0 +1,14 @@
+{
+ "brand":"kilas.", "music":"playful", "background":"location.jpg",
+ "comments":{
+ "a":{"text":"Ayo kawan kawan boikot gerai yg menolak uang tunai","url":"https://www.youtube.com/watch?v=a1sMNKm69ro&lc=UgxQF4ogQzUGlAI_TV14AaABAg"},
+ "b":{"text":"Dia cuma kariwan yg menjalan kan sop kantor ..kalo mau salahin salahin kantornya","url":"https://www.youtube.com/watch?v=a1sMNKm69ro&lc=Ugzevbf1hnoyZwRyUfZ4AaABAg"},
+ "c":{"text":"Hrsnya dua opsi cash dan qris...","url":"https://www.youtube.com/watch?v=a1sMNKm69ro&lc=Ugx5oBb4egD_l5cktLp4AaABAg"}
+ },
+ "shots":[
+ {"type":"hook","person":"person.png","card":"card.png","title":["MAU BELI ROTI","DUITNYA ADA","KOK DITOLAK?"],"voice":"intro.wav","source":"Tribun Jateng / Foto RRI","sfx":[[0,"impact",0.12]]},
+ {"type":"clip","file":"news.mp4","in":21.6,"region":[440,0,400,720],"source":"Tribun Jateng","flash":true,"voice":"buyer.wav","tag":"UANG TUNAI","tag_at":0.4,"emphasis":true,"captions":[[0,"Pas mau bayar,"],[0.92,"si nenek bawa uang tunai."]],"sfx":[[0,"whoosh",0.1]]},
+ {"type":"location","file":"protest.mp4","in":46.14,"duration":6.42,"region":[442,0,396,498],"source":"TirtoID / Rekaman lokasi","captions":[[0,"Uang cash itu harus kalian terima."],[1.73,"Masa harus QRIS?"],[2.77,"Nenek-nenek itu kan…"],[4.27,"nggak ada QRIS-nya. Gimana?"]]},
+ {"type":"focus","ids":["a","b","c"],"voice":"response.wav","captions":[[0,"Tapi ada juga yang justru"],[0.95,"ngebelain kasirnya."]],"source":"Komentar YouTube / TirtoID","sfx":[[0,"pop",0.1]]}
+ ]
+}

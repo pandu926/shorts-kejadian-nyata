@@ -6,7 +6,7 @@ Siapkan profil lokal dan tentukan lokasinya melalui `$FEMALE_V6_PROFILE`. Baca f
 
 Profil Female V6 berbeda dari skill dokumenter DenkhulDoc V6, suara utama atau preset Female V5. Jika profil tidak tersedia, teruskan penyusunan bahan dan tanyakan lokasi profil atau pilihan pengganti sebelum mengklaim hasil akhir sesuai suara. Jangan mengganti suara secara diam-diam. Jika memakai layanan eksternal, ikuti otorisasi pengguna dan batas biaya yang berlaku.
 
-Untuk lingkungan awal, mesin yang digunakan adalah Vertex AI gemini-3.8-flash-tts. Gunakan konfigurasi profil aktif yang sudah diverifikasi. Bila memakai helper new_project.py dari kit make-2d-video, periksa parameter override suara dan hindari menjalankan seluruh berkas sebagai modul jika ada perintah CLI pada tingkat atas. Jangan menjalankan skrip proyek lama yang sekaligus mengunggah file.
+Untuk lingkungan awal, mesin yang digunakan adalah Vertex AI gemini-3.8-flash-tts. Gunakan konfigurasi profil aktif yang sudah diverifikasi. Mesin tersebut tidak diperlukan untuk demo atau render dari WAV yang sudah tersedia. Siapkan WAV per adegan dengan provider yang diizinkan melalui konfigurasi lokal. Siapkan master lebih dulu bila perlu memakai efek khusus. Jangan unggah kredensial ke folder proyek.
 
 Contoh arahan akting untuk berita ringan
 

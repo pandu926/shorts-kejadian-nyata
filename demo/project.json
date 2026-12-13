@@ -1,0 +1,472 @@
+{
+  "brand": "kilas.",
+  "audio": "master.flac",
+  "background": "shop.jpg",
+  "comments": {
+    "3": {
+      "text": "Ayo kawan kawan boikot gerai yg menolak uang tunai",
+      "likes": 10,
+      "color": "#5b43ae"
+    },
+    "7": {
+      "text": "Salah bosnya yg buat peraturan kalau pelayannya hanya kerja saja..",
+      "likes": 8,
+      "color": "#bb4067"
+    },
+    "76": {
+      "text": "Dia cuma kariwan yg menjalan kan sop kantor ..kalo mau salahin salahin kantornya",
+      "likes": 1,
+      "color": "#bb4067"
+    },
+    "38": {
+      "text": "Hrsnya dua opsi cash dan qris...",
+      "likes": 0,
+      "color": "#3d7670"
+    },
+    "19": {
+      "text": "Mulai sekarang aku gak akan beli Roti O lagi",
+      "likes": 3,
+      "color": "#bb4067"
+    },
+    "16": {
+      "text": "Apakah uang rupiah fisik sudah tidak laku lagi???? Mengerikan sekali",
+      "likes": 1,
+      "color": "#bb4067"
+    },
+    "20": {
+      "text": "Mantap bang gass aj bang orang mau bayar susah padahal itu uang RI",
+      "likes": 1,
+      "color": "#3d7670"
+    },
+    "27": {
+      "text": "Btul kata si om,",
+      "likes": 1,
+      "color": "#5b43ae"
+    },
+    "15": {
+      "text": "Gak ada kata maaf, lama2 nglunjak",
+      "likes": 1,
+      "color": "#5b43ae"
+    }
+  },
+  "shots": [
+    {
+      "frames": 108,
+      "offset": 0.08,
+      "speech": 3.41891667,
+      "source": "Tribun Jateng  /  Foto gerai: RRI",
+      "flash": false,
+      "type": "hook",
+      "person": "person.png",
+      "card": "evidence.png",
+      "title": [
+        "MAU BELI ROTI",
+        "DUITNYA ADA",
+        "KOK DITOLAK?"
+      ]
+    },
+    {
+      "frames": 103,
+      "offset": -0.01108333,
+      "speech": 3.33841667,
+      "source": "Tribun Jateng  /  @folkkonoha",
+      "flash": true,
+      "captions": [
+        [
+          0.0,
+          "Jadi ceritanya,"
+        ],
+        [
+          1.6358,
+          "Desember 2025 lalu,"
+        ]
+      ],
+      "type": "clip",
+      "file": "clip1.mp4",
+      "tag": "DESEMBER 2025",
+      "tag_at": 0
+    },
+    {
+      "frames": 96,
+      "offset": -0.016,
+      "speech": 3.114,
+      "source": "Foto gerai  /  RRI • Sugandi",
+      "flash": false,
+      "captions": [
+        [
+          0.0,
+          "seorang nenek mau beli Roti’O"
+        ],
+        [
+          1.5259,
+          "di Halte Monas, Jakarta."
+        ]
+      ],
+      "type": "photo",
+      "file": "shop.jpg",
+      "labels": [
+        "HALTE MONAS",
+        "JAKARTA"
+      ]
+    },
+    {
+      "frames": 76,
+      "offset": -0.012,
+      "speech": 2.42695833,
+      "source": "Tribun Jateng  /  @folkkonoha",
+      "flash": false,
+      "captions": [
+        [
+          0.0,
+          "Pas mau bayar,"
+        ],
+        [
+          1.1892,
+          "si nenek bawa uang tunai."
+        ]
+      ],
+      "type": "clip",
+      "file": "clip3.mp4",
+      "tag": "UANG TUNAI",
+      "tag_at": 0.4,
+      "emphasis": true
+    },
+    {
+      "frames": 110,
+      "offset": -0.028375,
+      "speech": 3.59025,
+      "source": "Tribun Jateng  /  @folkkonoha",
+      "flash": false,
+      "captions": [
+        [
+          0.0,
+          "Masalahnya, saat itu gerainya"
+        ],
+        [
+          1.7592,
+          "cuma melayani pembayaran nontunai."
+        ]
+      ],
+      "type": "clip",
+      "file": "clip4.mp4",
+      "tag": "SAAT ITU  •  NONTUNAI",
+      "tag_at": 0.45
+    },
+    {
+      "frames": 62,
+      "offset": -0.01479167,
+      "speech": 1.981375,
+      "source": "Tribun Jateng  /  @folkkonoha",
+      "flash": false,
+      "captions": [
+        [
+          0.0,
+          "Sampai ada yang protes begini, nih."
+        ]
+      ],
+      "type": "clip",
+      "file": "clip5.mp4"
+    },
+    {
+      "frames": 193,
+      "offset": -0.01008333,
+      "speech": 6.43,
+      "source": "TirtoID  /  Rekaman lokasi",
+      "flash": false,
+      "type": "location",
+      "file": "clip-1.mp4",
+      "captions": [
+        [
+          0,
+          "Uang cash itu harus kalian terima."
+        ],
+        [
+          1.73,
+          "Masa harus QRIS?"
+        ],
+        [
+          2.77,
+          "Nenek-nenek itu kan…"
+        ],
+        [
+          4.27,
+          "nggak ada QRIS-nya. Gimana?"
+        ]
+      ]
+    },
+    {
+      "frames": 111,
+      "offset": -0.01341667,
+      "speech": 3.61883333,
+      "source": "Komentar YouTube  /  TirtoID",
+      "flash": true,
+      "captions": [
+        [
+          0.0,
+          "Nah, pas videonya rame,"
+        ],
+        [
+          1.7732,
+          "coba lihat kolom komentarnya."
+        ]
+      ],
+      "type": "scroll",
+      "ids": [
+        "27",
+        "15",
+        "16",
+        "19",
+        "20",
+        "3",
+        "76",
+        "38"
+      ]
+    },
+    {
+      "frames": 45,
+      "offset": -0.00458333,
+      "speech": 1.406875,
+      "source": "Komentar YouTube  /  TirtoID",
+      "flash": false,
+      "captions": [
+        [
+          0.0,
+          "Ada yang ngajak boikot."
+        ]
+      ],
+      "type": "focus",
+      "ids": [
+        "19",
+        "3",
+        "76"
+      ]
+    },
+    {
+      "frames": 64,
+      "offset": -0.00770833,
+      "speech": 2.04620833,
+      "source": "Komentar YouTube  /  TirtoID",
+      "flash": false,
+      "captions": [
+        [
+          0.0,
+          "Tapi ada juga yang justru"
+        ],
+        [
+          1.0026,
+          "ngebelain kasirnya."
+        ]
+      ],
+      "type": "focus",
+      "ids": [
+        "3",
+        "76",
+        "38"
+      ]
+    },
+    {
+      "frames": 118,
+      "offset": -0.00483333,
+      "speech": 3.82920833,
+      "source": "Komentar YouTube  /  TirtoID",
+      "flash": false,
+      "captions": [
+        [
+          0.0,
+          "Katanya, yang bikin aturan kan bosnya."
+        ],
+        [
+          2.4507,
+          "Pegawainya cuma kerja."
+        ]
+      ],
+      "type": "focus",
+      "ids": [
+        "3",
+        "7",
+        "38"
+      ]
+    },
+    {
+      "frames": 78,
+      "offset": -0.01895833,
+      "speech": 2.51020833,
+      "source": "Komentar YouTube  /  TirtoID",
+      "flash": false,
+      "captions": [
+        [
+          0.0,
+          "Terus, ada satu komentar"
+        ],
+        [
+          1.23,
+          "yang simpel banget."
+        ]
+      ],
+      "type": "focus",
+      "ids": [
+        "76",
+        "38",
+        "16"
+      ]
+    },
+    {
+      "frames": 102,
+      "offset": -0.01875,
+      "speech": 3.30975,
+      "source": "Komentar YouTube  /  TirtoID",
+      "flash": false,
+      "captions": [
+        [
+          0.0,
+          "Kenapa nggak sediain dua pilihan aja?"
+        ],
+        [
+          2.1182,
+          "Tunai sama QRIS."
+        ]
+      ],
+      "type": "focus",
+      "ids": [
+        "76",
+        "38",
+        "16"
+      ]
+    },
+    {
+      "frames": 45,
+      "offset": -0.019,
+      "speech": 1.39575,
+      "source": "Tribun Jateng  /  @folkkonoha",
+      "flash": false,
+      "captions": [
+        [
+          0.0,
+          "Dan tahu nggak, ujungnya gimana?"
+        ]
+      ],
+      "type": "clip",
+      "file": "clip12.mp4"
+    },
+    {
+      "frames": 58,
+      "offset": -0.03325,
+      "speech": 1.84958333,
+      "source": "Pernyataan Roti’O  /  Tribun Jateng",
+      "flash": true,
+      "captions": [
+        [
+          0.0,
+          "Manajemen Roti’O minta maaf."
+        ]
+      ],
+      "type": "statement",
+      "file": "apology.png",
+      "rect": [
+        48,
+        473,
+        646,
+        572
+      ]
+    },
+    {
+      "frames": 98,
+      "offset": -0.027,
+      "speech": 3.19,
+      "source": "RRI  /  30 Desember 2025",
+      "flash": false,
+      "captions": [
+        [
+          0.0,
+          "Tanggal 30 Desember,"
+        ],
+        [
+          1.5631,
+          "RRI memberitakan,"
+        ]
+      ],
+      "type": "article",
+      "file": "article.png",
+      "marks": []
+    },
+    {
+      "frames": 95,
+      "offset": -0.01366667,
+      "speech": 3.08125,
+      "source": "RRI  /  30 Desember 2025",
+      "flash": false,
+      "captions": [
+        [
+          0.0,
+          "seluruh gerai Roti’O menerima"
+        ],
+        [
+          1.5098,
+          "pembayaran tunai dan nontunai."
+        ]
+      ],
+      "type": "article",
+      "file": "article.png",
+      "marks": [
+        [
+          44,
+          555,
+          744,
+          56
+        ],
+        [
+          44,
+          613,
+          279,
+          56
+        ]
+      ]
+    },
+    {
+      "frames": 103,
+      "offset": -0.00908333,
+      "speech": 3.34029167,
+      "source": "Komentar TirtoID  /  RRI",
+      "flash": true,
+      "captions": [
+        [
+          0.0,
+          "Jadi yang diminta netizen tadi,"
+        ],
+        [
+          1.6367,
+          "kejadian beneran, cuy!"
+        ]
+      ],
+      "type": "compare",
+      "file": "article.png",
+      "crop": [
+        25,
+        530,
+        831,
+        799
+      ],
+      "comment": "38",
+      "tag": "TUNAI + NONTUNAI"
+    },
+    {
+      "frames": 89,
+      "offset": -0.012125,
+      "speech": 2.61758333,
+      "source": "Tribun Jateng  /  @folkkonoha",
+      "flash": false,
+      "captions": [
+        [
+          0.0,
+          "Kalau lo jadi kasirnya,"
+        ],
+        [
+          1.2826,
+          "waktu itu lo bakal gimana?"
+        ]
+      ],
+      "type": "clip",
+      "file": "clip17.mp4"
+    }
+  ]
+}
